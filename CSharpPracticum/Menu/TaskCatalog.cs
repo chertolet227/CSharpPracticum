@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Text;
 using CSharpPracticum.Common;
@@ -11,7 +11,7 @@ namespace CSharpPracticum.Menu
         {
             return new Dictionary<int, ITask>
             {
-
+                [1] = new Tasks.Level1.Task01_HelloWorld(),
             };
         }
     }
