@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+tasks.json
+tasks.json.tmp
+writer-demo.txt
+TestResults/
+.vscode/
+tasks.json.*.tmp
