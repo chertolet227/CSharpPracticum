@@ -46,6 +46,16 @@ namespace CSharpPracticum.Menu
                 [33] = new Tasks.Level2.Task33_Employees(),
                 [34] = new Tasks.Level2.Task34_WordGroups(),
                 [35] = new Tasks.Level2.Task35_PullRequest(),
+                [36] = new Tasks.Level3.Task36_Duplicates(),
+                [37] = new Tasks.Level3.Task37_Fibonacci(),
+                [38] = new Tasks.Level3.Task38_ListBenchmark(),
+                [39] = new Tasks.Level3.Task39_EvenNumbers(),
+                [40] = new Tasks.Level3.Task40_Download(),
+                [41] = new Tasks.Level3.Task41_WhenAll(),
+                [42] = new Tasks.Level3.Task42_Cancellation(),
+                [43] = new Tasks.Level3.Task43_ExceptionOrder(),
+                [44] = new Tasks.Level3.Task44_TodoList(),
+                [45] = new Tasks.Level3.Task45_LibraryDemo(),
             };
         }
     }
