@@ -53,3 +53,47 @@ git --no-pager log --graph --oneline --all
 
 Также разобрался в различиях между операциями 
 Commit, Push, Pull и Merge.
+
+## Task 35 — Branches & PR
+
+### Commands
+
+```powershell
+git check-ignore -v bin/test.dll obj/test.txt .vs/test demo.user
+git merge --no-ff level-2 -m "feat: task 35 - merge level 2"
+git --no-pager log -3 --oneline
+git rev-list --count main..HEAD
+git rebase -i HEAD~3
+git --no-pager log --oneline -5
+git rev-list --count main..HEAD
+git merge --no-ff feature/rebase-demo -m "docs: task 35 - merge rebase demo"
+```
+
+### PR link
+
+https://github.com/chertolet227/CSharpPracticum/pull/1
+
+### Rebase result
+
+До объединения коммитов:
+
+лог пропал остался только
+63a72ce (HEAD -> feature/rebase-demo) docs: task 35 - check 3.
+
+После объединения коммитов:
+
+7fb5e6c (HEAD -> feature/rebase-demo)  docs: task 35 - combine three checks
+28e3717 (origin/main, origin/HEAD, main) Merge pull request #1 from chertolet227/feature/task-35
+f51eaaf (origin/feature/task-35, feature/task-35) docs: task 35 - describe params check
+2ee91e6  docs: task 35 - add menu checks section
+c070a08 feat: task 35 - merge level 2
+
+### What I learned
+
+В ходе выполнения задания я научился создавать
+Pull Request, работать с ветками, использовать
+Conventional Commits и выполнять интерактивный rebase.
+
+Разобрался в назначении файлов .gitignore и .editorconfig.
+На практике изучил операцию squash, объединив три
+коммита в один с сохранением внесённых изменений.
